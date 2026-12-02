@@ -2,12 +2,12 @@
 
 Maketo's daily Bitcoin market-mood reading from 0 (extreme fear) to 100 (extreme greed), since 1 Jan 2016.
 
-**This copy ends on 31 Oct 2026.** Today's reading, and what is driving it, is on the live page:
+**This copy ends on 30 Nov 2026.** Today's reading, and what is driving it, is on the live page:
 **[Maketo Fear & Greed](https://maketo.com/fear-greed)** at maketo.com, updated once a day.
 
 ## File
 
-`maketo_fear_greed_daily.csv`: 3,953 rows, one per UTC day.
+`maketo_fear_greed_daily.csv`: 3,987 rows, one per UTC day.
 
 | Column | Meaning |
 |---|---|
@@ -29,7 +29,7 @@ It describes the market's mood. It is not a forecast of the price and not advice
 This is Maketo's own index. It is not the same series as other fear and greed indexes, which use different inputs.
 
 From 30 May 2026 each reading was recorded on its own day. Readings before 30 May 2026 were worked out afterwards with the same method, so today can be compared with the past (`worked_out_later` = `yes`). They are context, not proof that anyone could have traded on them at the time. Before 11 Jan 2024 only three parts (holders, price and miners) have records that go back that far,
-which is why `parts_used` is lower on older days. No reading was recorded on 22 to 25 Oct 2026; those days have no row, and the live page shows the last reading before a missing day. The full method is at
+which is why `parts_used` is lower on older days. The full method is at
 [maketo.com/fear-greed/methodology](https://maketo.com/fear-greed/methodology).
 
 ## Licence and credit
